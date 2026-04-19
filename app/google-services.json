@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "337944606146",
+    "project_id": "quickmart-99f5b",
+    "storage_bucket": "quickmart-99f5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337944606146:android:aeaf05b5cb7d862404525b",
+        "android_client_info": {
+          "package_name": "com.example.quick_mart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "337944606146-ibipqs54vsaoiv3vvo7crj5dgsdet7it.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.quick_mart",
+            "certificate_hash": "40c8b39d606894a584c324075441009c7abdbb80"
+          }
+        },
+        {
+          "client_id": "337944606146-cn9gsekr1fh787luogfoqinfmsaib78f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOduxs_26gI5h6Ph3f7AGg_YrhMep8O54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "337944606146-cn9gsekr1fh787luogfoqinfmsaib78f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
